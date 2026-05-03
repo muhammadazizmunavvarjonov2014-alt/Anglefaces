@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "children english",
+			"path": ".."
+		},
+		{
+			"name": "img angelfaces",
+			"path": "../../img angelfaces"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "children english"
+	}
+}
